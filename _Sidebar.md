@@ -1,2 +1,2 @@
-* [Home](/alessiodionisi/node-otp/wiki/Home)
-* Docs
+* [Home](/alessiodionisi/node-otp/wiki)
+* [Docs](/alessiodionisi/node-otp/wiki/docs)
