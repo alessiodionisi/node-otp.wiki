@@ -1,1 +1,2 @@
-2017 Alessio Dionisi
+MIT License
+Copyright (c) 2017 Alessio Dionisi
